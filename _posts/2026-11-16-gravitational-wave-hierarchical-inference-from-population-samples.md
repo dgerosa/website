@@ -11,4 +11,4 @@ When doing gravitational-wave population fits (the notorious Bayesian hierarchic
 
 
 F. De Santi, **D. Gerosa**, M. Mould.\
-[arXiv:2611.17428 [[astro-ph.HE]]](https://arxiv.org/abs/2611.17428).
+[arXiv:2611.17428 [astro-ph.HE]](https://arxiv.org/abs/2611.17428).
