@@ -1,7 +1,7 @@
 ---
-title: "Reconstructing parametric gravitational-wave population fits from non-parametric results without refitting the data"
+title: "Reconstructing and interpreting waveform deviations in gravitational-wave astronomy"
 date: 2026-12-18
-permalink: /posts/2026-12-18-reconstructing-parametric-gravitational-wave-population-fits-from-non-parametric-results-without-refitting-the-data
+permalink: /posts/2026-12-18-reconstructing-and-interpreting-waveform-deviations-in-gravitational-wave-astronomy
 tags:
   - Papers
   - Milano
