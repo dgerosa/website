@@ -14,11 +14,11 @@ The workshop will be in the [Bloomberg building](https://goo.gl/maps/fUHZu98wS86
 
 Breakfast and lunch will be kindly provided by JHU (thanks!).
 
-The idea is to do a full day of brainstorming and come up with possible research projects, so **there will be no talks.** As a form of introduction, we’ll have some **1-slide presentations (strictly <5 minutes!)** to explain what we have been doing. The 1-slide, 5-minute format is a bit brutal, but it really forces you to think about what really matters (if you don’t see your name on this list, no worries: you’ll get your share of time during the discussions!). The afternoon will instead be dedicated to discussions.
+The idea is to have a full day of brainstorming and come up with possible research projects, so **there will be no talks.** As a form of introduction, we’ll have some **1-slide presentations (strictly <5 minutes!)** to explain what we have been doing. The 1-slide, 5-minute format is a bit brutal, but it really forces you to think about what really matters (if you don’t see your name on this list, no worries: you’ll get your share of time during the discussions!). The afternoon will instead be dedicated to discussions.
 
 ---
 
-Here we are! And huge thanks to the cookies...
+Here we are! And huge thanks for the cookies...
 
 <br>
 
